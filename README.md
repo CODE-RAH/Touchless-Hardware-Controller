@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:2563eb,100:0f172a&text=AI%20IoT%20Hand%20Control&fontColor=ffffff&fontSize=45&fontAlignY=40&desc=MediaPipe%20%2B%20Serial%20Hardware%20Automation&descAlignY=63&animation=twinkling" width="100%" />
+
 # 🔌 سامانه هوشمند کنترل سخت‌افزار و IoT با ژست‌های حرکتی دست
 
 ### توسعه داده شده توسط تیم تخصصی CODE RAH 💻
